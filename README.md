@@ -31,6 +31,7 @@ A Curated List of [Mautic](https://github.com/mautic/mautic) Plugins, Blogs, Rep
 
 ## Plugins
 
+- [Deal Flow](https://dealflowplugin.com) - Commercial Revenue Operations plugin for self-hosted Mautic. Adds deals with amount, close date and owner, kanban pipelines, buying-committee roles across multiple contacts on one deal, notes, tasks and attachments, bidirectional Mautic stage sync, a REST API and webhooks. One-time license, unlimited users - see current price at https://dealflowplugin.com/#pricing.
 - [mautic/mautic-typo3](https://github.com/mautic/mautic-typo3) - Add-on TYPO3 extension
 - [thirdset/ThirdSetMauticTimingBundle](https://github.com/thirdset/ThirdSetMauticTimingBundle) - Mautic plugin for setting the timing (hours of the day, days of the week, etc) for when to trigger campaign events.
 - [ChrisRAoW/mautic-rss-to-email-bundle](https://github.com/ChrisRAoW/mautic-rss-to-email-bundle) - Mautic plugin to send emails from RSS
